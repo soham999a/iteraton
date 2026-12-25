@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Abstract four-part sculptural form">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="52%">
+      <stop offset="0%" stop-color="#ECEAFF"/>
+      <stop offset="45%" stop-color="#F6F4FF"/>
+      <stop offset="100%" stop-color="#FBFAF7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cobalt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6F86F0"/>
+      <stop offset="55%" stop-color="#3F58D4"/>
+      <stop offset="100%" stop-color="#2E43B5"/>
+    </linearGradient>
+    <linearGradient id="lilac" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CFC6FF"/>
+      <stop offset="55%" stop-color="#A89AEE"/>
+      <stop offset="100%" stop-color="#8A79D8"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BFE2D6"/>
+      <stop offset="55%" stop-color="#7FC0AC"/>
+      <stop offset="100%" stop-color="#5EA993"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7C3B8"/>
+      <stop offset="55%" stop-color="#F09A8A"/>
+      <stop offset="100%" stop-color="#E07A67"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#2A2F5A" flood-opacity="0.12"/>
+    </filter>
+    <filter id="innerGlow" x="-10%" y="-10%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="arithmetic" k2="1" k3="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- background glow -->
+  <ellipse cx="470" cy="430" rx="360" ry="340" fill="url(#bgGlow)"/>
+
+  <!-- subtle orbit rings -->
+  <ellipse cx="455" cy="445" rx="290" ry="170" fill="none" stroke="#6A74C8" stroke-opacity="0.16" stroke-width="1.5" transform="rotate(-24 455 445)"/>
+  <ellipse cx="455" cy="445" rx="345" ry="200" fill="none" stroke="#6A74C8" stroke-opacity="0.10" stroke-width="1.2" transform="rotate(28 455 445)"/>
+
+  <g filter="url(#softShadow)">
+    <!-- Cobalt lobe (top) -->
+    <g transform="translate(455 250)">
+      <path d="M0-150 C72-150 132-96 140-18 C148 58 104 126 28 146 C-18 158 -72 148 -112 112 C-156 70 -166 -2 -146-62 C-124-126 -68-150 0-150 Z" fill="url(#cobalt)"/>
+      <path d="M-18-118 C28-132 86-108 108-62 C126-20 118 38 86 78 C58 112 10 126 -34 112 C-82 96 -112 52 -112 2 C-112-56 -74-102 -18-118 Z" fill="#8FA2FF" fill-opacity="0.22"/>
+      <ellipse cx="-25" cy="-55" rx="58" ry="38" fill="#FFFFFF" fill-opacity="0.16" transform="rotate(-20 -25 -55)"/>
+    </g>
+
+    <!-- Lilac lobe (left) -->
+    <g transform="translate(285 470)">
+      <path d="M-40-140 C34-156 112-126 148-62 C184 4 176 92 126 146 C78 198 -6 214 -76 178 C-150 140 -178 54 -154-28 C-134-96 -98-128 -40-140 Z" fill="url(#lilac)"/>
+      <path d="M-42-104 C10-120 72-96 100-48 C130 4 124 72 84 114 C44 156 -20 162 -72 132 C-126 100 -142 34 -118-26 C-100-72 -76-96 -42-104 Z" fill="#E7E2FF" fill-opacity="0.35"/>
+      <ellipse cx="-30" cy="-45" rx="52" ry="34" fill="#FFFFFF" fill-opacity="0.22" transform="rotate(-15 -30 -45)"/>
+    </g>
+
+    <!-- Mint lobe (bottom) -->
+    <g transform="translate(470 620)">
+      <path d="M10-130 C86-132 150-86 170-10 C190 70 156 150 84 182 C10 214 -80 196 -134 138 C-188 78 -186 -10 -146-74 C-108-134 -56-128 10-130 Z" fill="url(#mint)"/>
+      <path d="M0-96 C56-100 106-64 122-6 C140 58 112 120 56 144 C-2 168 -72 150 -112 102 C-150 56 -146-10 -114-58 C-84-102 -44-96 0-96 Z" fill="#DFF3EC" fill-opacity="0.38"/>
+      <ellipse cx="-20" cy="-40" rx="54" ry="34" fill="#FFFFFF" fill-opacity="0.2" transform="rotate(-10 -20 -40)"/>
+    </g>
+
+    <!-- Coral lobe (right) -->
+    <g transform="translate(640 455)">
+      <path d="M30-145 C104-145 164-96 178-22 C194 62 158 140 90 176 C20 212 -70 200 -126 146 C-184 90 -192 0 -154-68 C-120-128 -50-145 30-145 Z" fill="url(#coral)"/>
+      <path d="M18-108 C72-112 120-74 134-14 C150 52 120 114 64 140 C8 166 -62 152 -104 106 C-146 58 -146-10 -114-60 C-84-106 -36-106 18-108 Z" fill="#FFDCD5" fill-opacity="0.35"/>
+      <ellipse cx="-15" cy="-48" rx="52" ry="34" fill="#FFFFFF" fill-opacity="0.2" transform="rotate(-15 -15 -48)"/>
+    </g>
+
+    <!-- central knot to unify the four lobes -->
+    <g transform="translate(462 452)">
+      <path d="M0-92 C40-92 78-68 96-30 C116 14 108 68 72 100 C36 132 -18 140 -62 120 C-110 98 -132 48 -122 0 C-110-56 -60-92 0-92 Z" fill="#6F79D9" fill-opacity="0.18"/>
+      <path d="M-10-58 C22-70 62-56 82-26 C102 6 98 52 70 78 C40 106 -6 112 -42 94 C-82 74 -96 30 -84-8 C-72-44 -44-52 -10-58 Z" fill="#FFFFFF" fill-opacity="0.35"/>
+    </g>
+  </g>
+
+  <!-- small accent sparkles -->
+  <g fill="#7E8BE6">
+    <circle cx="700" cy="260" r="5" fill="#F09A8A"/>
+    <circle cx="250" cy="300" r="4" fill="#6F86F0"/>
+    <circle cx="235" cy="640" r="5" fill="#7FC0AC"/>
+    <circle cx="705" cy="650" r="4" fill="#A89AEE"/>
+    <path d="M760 430 l6 14 14 6 -14 6 -6 14 -6-14 -14-6 14-6z" fill="#8A93E8" fill-opacity="0.7"/>
+    <path d="M170 455 l5 11 11 5 -11 5 -5 11 -5-11 -11-5 11-5z" fill="#8A93E8" fill-opacity="0.55"/>
+  </g>
+</svg>
