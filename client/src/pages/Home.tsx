@@ -103,7 +103,7 @@ export default function Home() {
           </div>
           <div className="hero-art" aria-label="Illustration of four connected dimensions of human capability">
             <div className="hero-art-glow" />
-            <img className="hero-art-image" src="/assets/hero-shape.svg" alt="Abstract four-part sculptural form in cobalt, lilac, mint, and coral" />
+            <img className="hero-art-image" src="/manus-storage/public/async-images/RWkIRfMDBxddGB889J42Yh/image-1.webp" alt="Abstract four-part sculptural form in cobalt, lilac, mint, and coral" />
             <div className="orbit orbit-one" />
             <div className="orbit orbit-two" />
             <div className="hero-label label-iq"><i className="quotient-dot blue" /> Thinking <small>IQ</small></div>
